@@ -1,0 +1,4 @@
+name,watts,quantity,poe_class
+Fixed IP camera,9.5,12,af
+PTZ IP camera,22,2,at
+Wi-Fi access point,16,4,at
